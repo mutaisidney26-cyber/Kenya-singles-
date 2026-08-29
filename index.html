@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveMatters KE | Success Stories & Kenyan Singles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        siteDark: '#121212',
+                        cardDark: '#1a1a1a',
+                        goldAccent: '#d4af37',
+                        warmOrange: '#c85a17'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#121212] text-gray-100 font-sans min-h-screen flex flex-col justify-between pb-24">
+
+    <!-- Top Navigation Bar -->
+    <header class="bg-[#1a1a1a] border-b border-gray-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <button class="text-gray-300 text-xl focus:outline-none" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-heart text-goldAccent text-lg"></i>
+                <span class="text-lg font-bold tracking-wide text-white">LoveMatters<span class="text-goldAccent">KE</span></span>
+            </div>
+            <button onclick="openLoginModal()" class="text-goldAccent font-semibold text-sm hover:underline">
+                Login
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-md mx-auto w-full px-4 py-6">
+        
+        <!-- Hero Photo Collage Section -->
+        <div class="grid grid-cols-2 gap-2.5 mb-10">
+            <div class="relative rounded-xl overflow-hidden shadow-lg border border-gray-800 h-40">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Single" class="w-full h-full object-cover">
+            </div>
+            <div class="relative rounded-xl overflow-hidden shadow-lg border border-gray-800 h-40">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80" alt="Single" class="w-full h-full object-cover">
+            </div>
+            <div class="relative rounded-xl overflow-hidden shadow-lg border border-gray-800 h-40">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=500&q=80" alt="Single" class="w-full h-full object-cover">
+            </div>
+            <div class="relative rounded-xl overflow-hidden shadow-lg border border-gray-800 h-40">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="Single" class="w-full h-full object-cover">
+            </div>
+        </div>
+
+        <!-- Success Stories Section (Matching Reference Style) -->
+        <div class="border-t border-gray-800 pt-8 mt-6">
+            <h2 class="text-center text-xl font-bold text-white mb-8 tracking-wide">Recent Success Stories</h2>
+            
+            <div class="space-y-10">
+                <!-- Story 1 -->
+                <div class="text-center bg-[#1a1a1a] border border-gray-800/80 p-6 rounded-3xl shadow-xl">
+                    <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-2 border-goldAccent shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=500&q=80" alt="Racheal" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-gray-300 text-xs italic leading-relaxed mb-4">
+                        "Joined LoveMatters to meet new people, make friends and hopefully find love. This site gave me varieties of options. I finally found the one. My prince charming flew down to see me. Thank you LoveMatters."
+                    </p>
+                    <h3 class="text-goldAccent font-bold text-sm tracking-wider uppercase">Racheal</h3>
+                </div>
+
+                <!-- Story 2 -->
+                <div class="text-center bg-[#1a1a1a] border border-gray-800/80 p-6 rounded-3xl shadow-xl">
+                    <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-2 border-goldAccent shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=500&q=80" alt="Nans" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-gray-300 text-xs italic leading-relaxed mb-4">
+                        "I joined looking for love but wasn't sure about it. As days went by I met many guys. Then came my love, we call each other a miracle ❤️ We have been together for 4 months now. I found the love of my life!"
+                    </p>
+                    <h3 class="text-goldAccent font-bold text-sm tracking-wider uppercase">Nans</h3>
+                </div>
+
+                <!-- Story 3 -->
+                <div class="text-center bg-[#1a1a1a] border border-gray-800/80 p-6 rounded-3xl shadow-xl">
+                    <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-2 border-goldAccent shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=500&q=80" alt="Christelle" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-gray-300 text-xs italic leading-relaxed mb-4">
+                        "Thank you very much LoveMatters, I found my other half. My darling, the love of my life. We plan to be together long-term. A thousand thanks to you!"
+                    </p>
+                    <h3 class="text-goldAccent font-bold text-sm tracking-wider uppercase">Christelle</h3>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Fixed Bottom CTA Banner -->
+    <div class="fixed bottom-0 left-0 right-0 bg-black/90 backdrop-blur-md border-t border-gray-800 p-4 shadow-2xl z-40">
+        <div class="max-w-md mx-auto text-center">
+            <h2 class="text-sm font-bold text-white mb-2">Meet Kenyan Singles</h2>
+            <button onclick="openJoinModal()" class="w-full bg-[#c85a17] hover:bg-[#b04f13] text-white font-bold py-3 px-4 rounded-xl shadow-lg flex items-center justify-center gap-2 text-sm transition">
+                <i class="fa-solid fa-envelope"></i> Join with Email
+            </button>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="fixed inset-0 bg-black/80 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-[#1a1a1a] border border-gray-800 max-w-sm w-full p-6 rounded-2xl relative">
+            <h3 class="text-lg font-bold text-white mb-4">Login to Your Account</h3>
+            <input type="email" placeholder="Email address" class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white mb-3 text-sm focus:outline-none focus:border-goldAccent">
+            <input type="password" placeholder="Password" class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white mb-4 text-sm focus:outline-none focus:border-goldAccent">
+            <button class="w-full bg-goldAccent text-black font-bold py-3 rounded-xl mb-2 text-sm">Sign In</button>
+            <button onclick="closeModals()" class="w-full text-gray-400 text-xs py-2">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Join Modal -->
+    <div id="join-modal" class="fixed inset-0 bg-black/80 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-[#1a1a1a] border border-gray-800 max-w-sm w-full p-6 rounded-2xl relative">
+            <h3 class="text-lg font-bold text-white mb-2">Create Your Free Account</h3>
+            <p class="text-xs text-gray-400 mb-4">Connect with verified matches across Kenya instantly.</p>
+            <input type="text" placeholder="Full Name" class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white mb-3 text-sm focus:outline-none focus:border-warmOrange">
+            <input type="email" placeholder="Email Address" class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white mb-3 text-sm focus:outline-none focus:border-warmOrange">
+            <input type="password" placeholder="Create Password" class="w-full bg-black border border-gray-700 rounded-xl px-4 py-3 text-white mb-4 text-sm focus:outline-none focus:border-warmOrange">
+            <button class="w-full bg-[#c85a17] text-white font-bold py-3 rounded-xl mb-2 text-sm">Continue & Browse Profiles</button>
+            <button onclick="closeModals()" class="w-full text-gray-400 text-xs py-2">Cancel</button>
+        </div>
+    </div>
+
+    <script>
+        function openLoginModal() {
+            document.getElementById('login-modal').classList.remove('hidden');
+        }
+        function openJoinModal() {
+            document.getElementById('join-modal').classList.remove('hidden');
+        }
+        function closeModals() {
+            document.getElementById('login-modal').classList.add('hidden');
+            document.getElementById('join-modal').classList.add('hidden');
+        }
+        function toggleMenu() {
+            alert('Menu options: Browse, Success Stories, Safety Tips');
+        }
+    </script>
+</body>
+              </html>
+              
